@@ -6,7 +6,7 @@ pageLayout: page
 ---
 
 <script setup>
-import AveragePriceCalculator from '../../../../components/average-price-calculator.vue'
+import AveragePriceCalculator from '../components/average-price-calculator.vue'
 </script>
 
 <AveragePriceCalculator />

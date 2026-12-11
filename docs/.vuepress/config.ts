@@ -2,7 +2,6 @@ import { viteBundler } from '@vuepress/bundler-vite'
 import { defineUserConfig } from 'vuepress'
 import { plumeTheme } from 'vuepress-theme-plume'
 import { computerScienceNotes } from './collections'
-import busuanzi from 'busuanzi.pure.js'
 
 import path from 'path'
 import crypto from 'crypto'
@@ -31,12 +30,14 @@ export default defineUserConfig({
 
   theme: plumeTheme({
 
-    hostname: 'jerrysheh.com',
+    hostname: 'https://jerrysheh.com',
 
     footer: {
       copyright: `
-        Copyright © 2017-2026 Jerry 
-        访客人数：<span id="busuanzi_value_site_uv" </span>
+        Copyright © 2017-2026 Jerry
+        <span id="busuanzi_container_site_uv" style="display:none">
+          访客人数：<span id="busuanzi_value_site_uv"></span>
+        </span>
       `
     },
 

@@ -6,7 +6,7 @@ pageLayout: page
 ---
 
 <script setup>
-import QRCodeGenerator from '../../../../components/qrcode-generator.vue'
+import QRCodeGenerator from '../components/qrcode-generator.vue'
 </script>
 
 <QRCodeGenerator />

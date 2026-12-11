@@ -7,7 +7,7 @@ createTime: 2025/12/22 18:36:13
 
 
 <script setup>
-import SubtitleJoiner from '../../../../components/subtitle-joiner.vue'
+import SubtitleJoiner from '../components/subtitle-joiner.vue'
 </script>
 
 <SubtitleJoiner />
