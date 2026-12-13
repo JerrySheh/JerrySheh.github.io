@@ -18,6 +18,36 @@ permalink: /notes/
 Changelog：
 
 ::: timeline
+- [《原则》第二部分：生活原则](/notes/principle-part-2/)
+  time=2026-12-09 type=success
+
+  拥抱现实、五步流程、头脑极度开放、理解人与人大不相同、有效决策。
+
+- [《原则》第一部分：我的历程](/notes/principle-part-1/)
+  time=2026-11-22 type=success
+
+  瑞·达利欧的成长与桥水基金的创立历程。
+
+- [《股票魔法师：纵横天下股市的奥秘》](/notes/trade-like-a-stock-market-wizard/)
+  time=2026-11-19 type=success
+
+  SEPA策略、趋势交易、基本面关注点、追随领头羊与风险管理。
+
+- [《笑傲股市》第三部分：像专家一样投资](/notes/how-to-make-money-in-stocks-part-3/)
+  time=2026-09-12 type=success
+
+  五大经典牛股图表形态、强势行业与23个投资法则。
+
+- [《笑傲股市》第二部分：赢在起跑处](/notes/how-to-make-money-in-stocks-part-2/)
+  time=2026-09-12 type=success
+
+  抛售止损策略、卖出获利策略、资产配置与投资者常犯的21个错误。
+
+- [《笑傲股市》第一部分：股海淘金的CAN SLIM法则](/notes/how-to-make-money-in-stocks-part-1/)
+  time=2026-09-12 type=success
+
+  CAN SLIM 选股七大核心法则。
+
 - [《投资最重要的事》](/notes/the-most-important-thing/)
   time=2026-08-09 type=success
 
