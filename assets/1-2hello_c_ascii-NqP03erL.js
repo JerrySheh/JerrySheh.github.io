@@ -1,0 +1,1 @@
+var e=`/images/csapp/1-2hello_c_ascii.png`;export{e as t};

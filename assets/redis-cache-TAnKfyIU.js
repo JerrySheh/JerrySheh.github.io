@@ -1,0 +1,1 @@
+var e=`/images/middleware/redis-cache.png`;export{e as t};
