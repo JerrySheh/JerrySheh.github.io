@@ -1,0 +1,1 @@
+var e=`/images/Java/pointer_move.png`;export{e as t};

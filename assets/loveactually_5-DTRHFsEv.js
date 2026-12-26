@@ -1,0 +1,1 @@
+var e=`/images/movie_capture/loveactually_1.jpg`,t=`/images/movie_capture/loveactually_5.jpg`;export{e as n,t};
