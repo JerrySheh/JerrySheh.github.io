@@ -23,7 +23,7 @@ export const navbar = defineNavbarConfig([
   {
     text: '计算机',
     items: [
-      { text: '计算机术语速查手册', link: '/computer-science-quick-reference/' },
+      { text: '计算机术语速查手册', link: '/computer-science/computer-science-quick-reference/' },
       { text: 'Java', link: '/java/kk3w1ne4/' },
       { text: '人工智能', link: '/ai/intro-ai-1/' },
       { text: '计算机网络', link: '/networking/preview/' },

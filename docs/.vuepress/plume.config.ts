@@ -20,6 +20,29 @@ export default defineThemeConfig({
   },
 
   navbar,
+
+  /**
+   * 【Workaround：修复 Windows 下多级目录集合自动侧边栏消失问题】
+   * vuepress-theme-plume@1.0.0-rc.220+ 在处理带 `sidebar: 'auto'` 的 doc 集合时，
+   * 会调用 `normalizeLink('/', removeLeadingSlash(collection.dir))` 并内部执行 `path.normalize('//a/b/')`。
+   * 对于 `computer-science/java` 等两级及以上目录，Windows 下 `path.normalize` 会将 `//computer-science/java/`
+   * 误判为 UNC 网络路径（`\\computer-science\java\`）并保留双斜杠前缀，导致后续 `getAutoDirSidebar`
+   * 只剥离一个 `/` 后得到 `/computer-science/java/`，无法匹配不带前导 `/` 的 `filePathRelative`，最终侧边栏为空。
+   *
+   * 规避方式：在顶层 `sidebar` 显式配置以单斜杠 `/` 开头的 `prefix`，主题会原样保留该值并跳过 `normalizeLink`；
+   * 同时必须移除 `collections.ts` 中对应集合的 `sidebar: 'auto'`，避免被集合配置覆盖。
+   * 注：`sidebarCollapsed` 仍保留在 `collections.ts` 中，主题仍会通过 `findCollection` 正确读取。
+   */
+  sidebar: Object.fromEntries(
+    computerScienceNotes.map((c) => [
+      c.linkPrefix ?? `/${c.dir.replace(/^\/+|\/+$/g, '')}/`,
+      {
+        items: 'auto' as const,
+        prefix: `/${c.dir.replace(/^\/+|\/+$/g, '')}/`,
+      },
+    ]),
+  ),
+
   social: [
     { icon: 'github', link: 'https://github.com/jerrySheh' },
 

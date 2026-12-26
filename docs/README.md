@@ -2,7 +2,7 @@
 pageLayout: home
 externalLinkIcon: false
 config:
-  - type: blog
+  - type: posts
     full: true
     background: tint-plate
     hero:
@@ -16,5 +16,5 @@ config:
         - theme: alt
           text: Github →
           link: https://github.com/pengzhanbo/vuepress-theme-plume
-title: Home
+title: 
 ---
